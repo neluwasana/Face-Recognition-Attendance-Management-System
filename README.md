@@ -4,8 +4,6 @@
 <h3>Frontend</h3>
 <img src="https://skillicons.dev/icons?i=html,css,js" /> <br>
 
-<img src="https://skillicons.dev/icons?i=python,flask,opencv,mysql,html,css,js" />
-
 Face Recognition Attendance Management System
 
 A web-based attendance management system developed using Python, Flask, OpenCV, and MySQL.
