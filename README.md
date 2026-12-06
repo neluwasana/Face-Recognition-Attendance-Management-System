@@ -1,3 +1,4 @@
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 Face Recognition Attendance Management System
 
 A web-based attendance management system developed using Python, Flask, OpenCV, and MySQL.
