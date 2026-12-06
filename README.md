@@ -3,9 +3,6 @@
 
 <h3>Frontend</h3>
 <img src="https://skillicons.dev/icons?i=html,css,js" /> <br>
-<h3>Database & Tools</h3>
-<img src="https://skillicons.dev/icons?i=mysql" />
-<p>MySQL Workbench</p>
 
 Face Recognition Attendance Management System
 
